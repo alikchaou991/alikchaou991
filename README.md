@@ -1,4 +1,4 @@
-# Hi, I'm [Ali Kchaou]
+# Hi, I'm Ali Kchaou
 
 **AI & Data Science Engineering Student** from Tunisia  
 Focused on Machine Learning, Deep Learning, NLP, and Computer Vision
